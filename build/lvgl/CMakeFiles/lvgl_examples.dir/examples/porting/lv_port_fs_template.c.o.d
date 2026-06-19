@@ -1,0 +1,3 @@
+lvgl/CMakeFiles/lvgl_examples.dir/examples/porting/lv_port_fs_template.c.o: \
+ /home/daniil/lfsrv/lxgui/lvgl/examples/porting/lv_port_fs_template.c \
+ /home/daniil/lfsrv/riscv32-linux-musl-cross/riscv32-linux-musl/include/stdc-predef.h

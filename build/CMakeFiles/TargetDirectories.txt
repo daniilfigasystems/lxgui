@@ -1,0 +1,17 @@
+/home/daniil/lfsrv/lxgui/build/CMakeFiles/lxgui.dir
+/home/daniil/lfsrv/lxgui/build/CMakeFiles/edit_cache.dir
+/home/daniil/lfsrv/lxgui/build/CMakeFiles/rebuild_cache.dir
+/home/daniil/lfsrv/lxgui/build/CMakeFiles/list_install_components.dir
+/home/daniil/lfsrv/lxgui/build/CMakeFiles/install.dir
+/home/daniil/lfsrv/lxgui/build/CMakeFiles/install/local.dir
+/home/daniil/lfsrv/lxgui/build/CMakeFiles/install/strip.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/lvgl.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/lvgl_thorvg.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/lvgl_examples.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/lvgl_demos.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/edit_cache.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/rebuild_cache.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/list_install_components.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/install.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/install/local.dir
+/home/daniil/lfsrv/lxgui/build/lvgl/CMakeFiles/install/strip.dir

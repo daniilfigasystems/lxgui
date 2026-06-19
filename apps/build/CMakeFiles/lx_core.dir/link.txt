@@ -1,0 +1,2 @@
+/home/daniil/lfsrv/riscv32-linux-musl-cross/bin/riscv32-linux-musl-ar qc liblx_core.a CMakeFiles/lx_core.dir/home/daniil/lfsrv/lxgui/app.c.o CMakeFiles/lx_core.dir/home/daniil/lfsrv/lxgui/statusbar.c.o CMakeFiles/lx_core.dir/home/daniil/lfsrv/lxgui/navbar.c.o CMakeFiles/lx_core.dir/home/daniil/lfsrv/lxgui/posix.c.o CMakeFiles/lx_core.dir/appentry.c.o
+/home/daniil/lfsrv/riscv32-linux-musl-cross/bin/riscv32-linux-musl-ranlib liblx_core.a

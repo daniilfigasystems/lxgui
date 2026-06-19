@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/daniil/lfsrv/lxgui/apps/build/cmake_install.cmake",
+		"/home/daniil/lfsrv/lxgui/apps/build/lvgl_build/cmake_install.cmake",
+		"/home/daniil/lfsrv/lxgui/apps/build/helloexample/cmake_install.cmake",
+		"/home/daniil/lfsrv/lxgui/apps/build/calculator/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
